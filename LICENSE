@@ -1,0 +1,50 @@
+MIT + NO AI License 1.0
+Source-Available License (Not OSI Open Source)
+
+Copyright (c) 2026 skshddjdjdhdhdhdj-lab
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to use,
+copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+1. Attribution and Redistribution
+   The above copyright notice and this entire license shall be included in all
+   copies or substantial portions of the Software. Every such copy, modified
+   or not, remains subject to this license.
+
+2. No AI Agents
+   "AI Agent" means any autonomous or semi-autonomous artificial intelligence
+   system, AI coding assistant, or AI chat assistant, including AI-powered IDE
+   extensions, command-line coding agents, MCP-connected agents, and AI-driven
+   pull-request or code-review bots.
+
+   You may not operate, configure, prompt, or give access to an AI Agent in
+   order to read, index, analyze, modify, execute, or otherwise interact with
+   the Software, in whole or in part, for any purpose.
+
+   This restriction does not apply to automation tools that do not use AI, such
+   as build systems, compilers, linters, and conventional CI/CD pipelines.
+
+3. No AI Training
+   You may not use the Software, in whole or in part, to train, fine-tune,
+   distill, evaluate, or benchmark any artificial intelligence or machine
+   learning model, or to create or supply a dataset for any of those purposes.
+
+   All rights to text and data mining of the Software are reserved, to the
+   fullest extent permitted by law.
+
+4. Termination
+   Your rights under this license end automatically if you violate any of its
+   conditions. You must then promptly stop using, copying, and distributing the
+   Software. Others who received copies from you keep their rights as long as
+   they comply with this license.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
